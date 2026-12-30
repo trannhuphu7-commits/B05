@@ -1,6 +1,6 @@
 # B05 — Bộ Đệm Ảnh & Tài Nguyên Trò Chơi Dưới Mức Trần Bộ Nhớ (LRU vs LFU)
 
-> **Đề tài DSA:** Thiết kế, cài đặt từ đầu, trực quan hóa và đánh giá hiệu năng hai chiến lược loại bỏ cache **LRU** và **LFU** dưới ràng buộc **trần bộ nhớ cứng theo dung lượng (`16 MB`, `Byte-based`)** bằng **Python 3 thuần thư viện chuẩn** (không cần cài thêm thư viện ngoài).
+> **Đề tài DSA:** Thiết kế, cài đặt từ đầu, trực quan hóa và đánh giá hiệu năng hai chiến lược loại bỏ cache **LRU** và **LFU** dưới ràng buộc **trần bộ nhớ cứng theo dung lượng (`16 MB`, `Byte-based`)** 
 
 ## Tổng quan
 
