@@ -1,0 +1,23 @@
+suite,workload,workload_label,cap_mb,steps,policy,hit_rate_pct,total_load_cost_ms,evictions,peak_mb,p95_latency_us,invariants_ok
+16MB_main,high_locality,Mục yêu thích lặp lại,16,10000,LRU,43.17,403629.1,5670,16.0,6.7,True
+16MB_main,high_locality,Mục yêu thích lặp lại,16,10000,LFU,62.79,272734.5,3703,16.0,4.8,True
+16MB_main,scene_switch,Chuyển cảnh đột ngột,16,10000,LRU,99.53,2941.5,30,16.0,1.2,True
+16MB_main,scene_switch,Chuyển cảnh đột ngột,16,10000,LFU,53.74,312715.2,4609,16.0,5.4,True
+16MB_main,sequential,Cuộn tuần tự,16,10000,LRU,0.0,721705.0,9983,16.0,5.3,True
+16MB_main,sequential,Cuộn tuần tự,16,10000,LFU,0.0,721705.0,9983,16.0,4.9,True
+16MB_main,random,Ngẫu nhiên,16,10000,LRU,7.34,667570.7,9254,16.0,4.8,True
+16MB_main,random,Ngẫu nhiên,16,10000,LFU,9.9,663533.1,8988,16.0,5.5,True
+16MB_main,bursty,Bùng phát,16,10000,LRU,53.82,330184.5,4607,16.0,4.7,True
+16MB_main,bursty,Bùng phát,16,10000,LFU,28.11,548878.1,7165,16.0,6.7,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,8,10000,LRU,24.83,545890.5,7510,8.0,5.0,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,8,10000,LFU,38.53,433239.8,6139,8.0,9.8,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,16,10000,LRU,43.17,403629.1,5670,16.0,7.5,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,16,10000,LFU,62.79,272734.5,3703,16.0,5.3,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,32,10000,LRU,62.21,268989.8,3749,32.0,4.9,True
+cap_sweep,high_locality,Mục yêu thích lặp lại,32,10000,LFU,68.02,233721.7,3164,32.0,5.4,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,8,10000,LRU,53.48,300954.6,4646,8.0,4.9,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,8,10000,LFU,42.47,408290.4,5741,8.0,6.3,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,16,10000,LRU,99.53,2941.5,30,16.0,1.4,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,16,10000,LFU,53.74,312715.2,4609,16.0,6.2,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,32,10000,LRU,99.53,2941.5,12,32.0,1.2,True
+cap_sweep,scene_switch,Chuyển cảnh đột ngột,32,10000,LFU,81.81,149085.6,1781,32.0,3.8,True
