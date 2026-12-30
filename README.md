@@ -91,7 +91,7 @@ cd B05
 ```bash
 python server.py
 ```
-Sau đó mở trình duyệt và truy cập **`http://127.0.0.1:8000`** *(không mở trực tiếp bằng Live Server vì cần lõi Python xử lý API)*.
+Sau đó mở trình duyệt và truy cập **`http://127.0.0.1:8000`** 
 
 ### 3. Chạy kiểm thử tự động (Unit Tests)
 ```bash
@@ -103,4 +103,4 @@ Kết quả mong đợi: **`Ran 11 tests ... OK`**
 ```bash
 python benchmarks/run_benchmarks.py
 ```
-Lệnh này đo song song `LRU` vs `LFU` ở `16 MB` (5 kịch bản) cùng phép quét trần `8 / 16 / 32 MB`, rồi cập nhật `benchmarks/results/summary.csv` và `benchmarks/results/summary.md`.
+
