@@ -64,7 +64,7 @@ B05/
 │       ├── workloads.py           # 200 ảnh (4 cảnh), 5 kịch bản & 2 preset Mini 3 đơn vị
 │       └── runner.py              # Chạy song song LRU & LFU trên cùng trace, đo p95 µs
 ├── tests/
-│   └── test_core.py               # 11 unit test (CTDL, ví dụ tr.49–50, biên, fuzz 500 bước)
+│   └── test_core.py               # 11 unit test (biên, fuzz 500 bước)
 ├── benchmarks/
 │   ├── run_benchmarks.py          # Benchmark 10.000 bước không GUI
 │   └── results/                   # Kết quả summary.csv & summary.md
