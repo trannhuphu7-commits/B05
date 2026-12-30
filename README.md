@@ -10,8 +10,6 @@ Dự án cài đặt để so sánh công bằng hai trường phái loại bỏ
 - **LRU (Least Recently Used):** Loại bỏ tài nguyên ít được truy cập gần đây nhất cho tới khi đủ chỗ trống.
 - **LFU (Least Frequently Used):** Loại bỏ tài nguyên có tần suất truy cập thấp nhất 
 
-Toàn bộ lõi thuật toán (`src/`) tách biệt hoàn toàn với giao diện web trực quan hóa (`server.py` + `web/index.html` — **0% logic cache trong JS**).
-
 ## Cấu trúc dữ liệu & Độ phức tạp
 
 | Chính sách | Cấu trúc dữ liệu tự cài trong `src/ds/` | `access(asset)` khi `HIT` | `access(asset)` khi `MISS` | Không gian |
