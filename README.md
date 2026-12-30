@@ -20,7 +20,6 @@ Dự án bao gồm giao diện web trực quan hóa (`server.py` + `web/`), bộ
 | **LFU** | Hash Map + Bảng tần suất (Frequency Map chứa Doubly Linked List) + biến `min_freq` | `O(1)` | `O(1)` trung bình (amortized)* | `O(N)` |
 
 *\*Do giới hạn theo dung lượng byte, việc thêm 1 tài nguyên lớn có thể cần loại bỏ `k` tài nguyên nhỏ (`O(k)` trong trường hợp xấu nhất của 1 lệnh gọi, nhưng độ phức tạp trung bình là `O(1)` vì mỗi phần tử chỉ bị loại tối đa 1 lần).*  
-*(Lưu ý: nếu LFU trong `src/` bạn dùng Min-Heap thì đổi thành `O(log N)` nhé.)*
 
 ### Các trường hợp biên (Edge Cases) đã xử lý
 - Cập nhật lại một `key` đã tồn tại với kích thước tài nguyên mới khác kích thước cũ.
