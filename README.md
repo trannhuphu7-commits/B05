@@ -8,7 +8,7 @@ Các bài toán cache cơ bản thường giới hạn sức chứa theo *số l
 
 Dự án cài đặt để so sánh công bằng hai trường phái loại bỏ đối lập:
 - **LRU (Least Recently Used):** Loại bỏ tài nguyên ít được truy cập gần đây nhất cho tới khi đủ chỗ trống.
-- **LFU (Least Frequently Used):** Loại bỏ tài nguyên có tần suất truy cập thấp nhất (phá hòa theo **LRU** trong cùng thùng tần suất) cho tới khi đủ chỗ trống.
+- **LFU (Least Frequently Used):** Loại bỏ tài nguyên có tần suất truy cập thấp nhất 
 
 Toàn bộ lõi thuật toán (`src/`) tách biệt hoàn toàn với giao diện web trực quan hóa (`server.py` + `web/index.html` — **0% logic cache trong JS**).
 
