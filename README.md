@@ -6,7 +6,7 @@
 
 Các bài toán cache cơ bản thường giới hạn sức chứa theo *số lượng phần tử*. Trong thực tế, ảnh/texture trong game và thư viện phương tiện có kích thước khác nhau (`128 KB – 3 MB`) và chi phí tải từ kho chậm khác nhau (`18 – 170 ms`), nên bộ nhớ đệm phải kiểm soát chặt theo **tổng dung lượng byte tối đa (`<= 16 MB`)**.
 
-Dự án tự cài đặt **100% hai cấu trúc dữ liệu nền tảng** (không dùng `dict`, `OrderedDict` hay `lru_cache` thay thế trong lõi cache) để so sánh công bằng hai trường phái loại bỏ đối lập:
+Dự án cài đặt để so sánh công bằng hai trường phái loại bỏ đối lập:
 - **LRU (Least Recently Used):** Loại bỏ tài nguyên ít được truy cập gần đây nhất cho tới khi đủ chỗ trống.
 - **LFU (Least Frequently Used):** Loại bỏ tài nguyên có tần suất truy cập thấp nhất (phá hòa theo **LRU** trong cùng thùng tần suất) cho tới khi đủ chỗ trống.
 
