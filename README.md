@@ -97,7 +97,7 @@ Sau đó mở trình duyệt và truy cập **`http://127.0.0.1:8000`** *(không
 ```bash
 python -m unittest discover -s tests -v
 ```
-Kết quả mong đợi: **`Ran 11 tests ... OK`** (kiểm tra 2 CTDL, đúng ví dụ Hình 20 tr. 49 & tr. 50, đuổi dây chuyền `16 MB`, `Cache Bypass`, fuzz 500 bước kiểm tra 3 bất biến).
+Kết quả mong đợi: **`Ran 11 tests ... OK`** 
 
 ### 4. Chạy Benchmark 10.000 bước (không GUI)
 ```bash
